@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Star, Award, BookOpen, Users, ChevronDown } from 'lucide-react';
 
@@ -151,7 +151,8 @@ export default function HomePage() {
           </h1>
           <div className="w-20 h-px bg-gold-600 mx-auto mb-6"></div>
           <p className="text-white/70 text-lg md:text-xl font-light leading-relaxed max-w-2xl mx-auto mb-10">
-            传承千年风水智慧，融合现代科学视角<br />
+            传承千年风水智慧，融合现代科学视角
+            <br />
             为您的居家、事业与人生提供专业风水指引
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -159,14 +160,20 @@ export default function HomePage() {
               预约免费咨询
               <ArrowRight size={16} />
             </Link>
-            <Link to="/services" className="btn-outline border-white/50 text-white hover:bg-white/10 hover:border-white text-base px-10 py-4 tracking-widest">
+            <Link
+              to="/services"
+              className="btn-outline border-white/50 text-white hover:bg-white/10 hover:border-white text-base px-10 py-4 tracking-widest"
+            >
               了解更多
             </Link>
           </div>
         </div>
 
         {/* Scroll down */}
-        <a href="#services" className="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/40 hover:text-gold-400 transition-colors animate-bounce">
+        <a
+          href="#services"
+          className="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/40 hover:text-gold-400 transition-colors animate-bounce"
+        >
           <ChevronDown size={24} />
         </a>
       </section>
@@ -210,7 +217,10 @@ export default function HomePage() {
                 </h3>
                 <div className="w-8 h-px bg-gold-400 mb-3"></div>
                 <p className="text-ink-500 text-sm leading-relaxed">{svc.desc}</p>
-                <Link to="/services" className="mt-5 inline-flex items-center gap-1 text-gold-600 text-xs tracking-wider hover:gap-2 transition-all">
+                <Link
+                  to="/services"
+                  className="mt-5 inline-flex items-center gap-1 text-gold-600 text-xs tracking-wider hover:gap-2 transition-all"
+                >
                   了解详情 <ArrowRight size={12} />
                 </Link>
               </div>
@@ -232,8 +242,7 @@ export default function HomePage() {
                     <circle cx="100" cy="100" r="90" stroke="#c9a076" strokeWidth="1"/>
                     <circle cx="100" cy="100" r="60" stroke="#c9a076" strokeWidth="0.5" strokeDasharray="4 3"/>
                     <circle cx="100" cy="100" r="30" stroke="#c9a076" strokeWidth="1"/>
-                    {/* 8 trigrams */}
-                    {[0,45,90,135,180,225,270,315].map((angle, i) => {
+                    {[0, 45, 90, 135, 180, 225, 270, 315].map((angle, i) => {
                       const rad = (angle * Math.PI) / 180;
                       const x = 100 + 75 * Math.sin(rad);
                       const y = 100 - 75 * Math.cos(rad);
@@ -246,21 +255,19 @@ export default function HomePage() {
                         </g>
                       );
                     })}
-                    {/* Center taichi */}
                     <circle cx="100" cy="100" r="20" fill="#c9a076" opacity="0.4"/>
-                    <path d="M100 80 A10 10 0 0 1 100 100 A10 10 0 0 0 100 120 A20 20 0 0 1 100 80Z" fill="#1c1917" opacity="0.6"/>
+                    <path
+                      d="M100 80 A10 10 0 0 1 100 100 A10 10 0 0 0 100 120 A20 20 0 0 1 100 80Z"
+                      fill="#1c1917"
+                      opacity="0.6"
+                    />
                     <circle cx="100" cy="90" r="4" fill="#c9a076"/>
                     <circle cx="100" cy="110" r="4" fill="#1c1917" opacity="0.8"/>
                   </svg>
-                  <div className="font-serif text-2xl text-gold-300 tracking-widest">
-                    八卦定位
-                  </div>
-                  <div className="text-gold-500 text-xs tracking-[0.3em] mt-2">
-                    BAGUA · 风水罗盘
-                  </div>
+                  <div className="font-serif text-2xl text-gold-300 tracking-widest">八卦定位</div>
+                  <div className="text-gold-500 text-xs tracking-[0.3em] mt-2">BAGUA · 风水罗盘</div>
                 </div>
               </div>
-              {/* Floating badge */}
               <div className="absolute -bottom-6 -right-6 bg-gold-600 text-white p-5 shadow-xl">
                 <div className="font-serif text-3xl font-medium">30+</div>
                 <div className="text-xs tracking-wider mt-1">年专业经验</div>
@@ -272,7 +279,8 @@ export default function HomePage() {
               <div className="section-subtitle mb-3">About Us · 关于我们</div>
               <h2 className="section-title mb-4">
                 传承千年智慧
-                <br />守护现代生活
+                <br />
+                守护现代生活
               </h2>
               <div className="divider-ornament max-w-xs mb-6">
                 <span className="text-gold-500 text-lg">龍</span>
@@ -374,7 +382,10 @@ export default function HomePage() {
           <p className="text-white/80 mb-8 text-lg">
             立即预约免费咨询，让专业风水师为您解析命运密码
           </p>
-          <Link to="/contact" className="btn-gold text-base px-12 py-4 tracking-widest inline-flex items-center gap-2">
+          <Link
+            to="/contact"
+            className="btn-gold text-base px-12 py-4 tracking-widest inline-flex items-center gap-2"
+          >
             免费预约咨询
             <ArrowRight size={16} />
           </Link>
@@ -382,4 +393,4 @@ export default function HomePage() {
       </section>
     </div>
   );
-}
+} 
